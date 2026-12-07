@@ -20,7 +20,8 @@ component{
             //Application Aspects
             handlerCaching 			= true,
             eventCaching			= true,
-            jsonPayloadToRC         = true
+            jsonPayloadToRC         = true,
+			implicitViews = true
         };
 
 

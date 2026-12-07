@@ -15,6 +15,8 @@ RUN rm -f /app/config/Coldbox.cfc
 
 COPY ./build/Coldbox.cfc /app/config/Coldbox.cfc
 
+RUN rm -rf ./build
+
 # Healthcheck environment variables
 ENV HEALTHCHECK_URI "http://127.0.0.1:8080/?healthcheck=true"
 
