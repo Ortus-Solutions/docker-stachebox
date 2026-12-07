@@ -1,11 +1,13 @@
-FROM ortussolutions/commandbox:lucee5
+FROM ortussolutions/commandbox:boxlang
 
 WORKDIR /
 RUN rm -rf /app && mkdir -p /app
 
 WORKDIR /app
 
-RUN box coldbox create app name=stachebox skeleton=supersimple && box install --force coldbox@7 && rm -rf testbox
+RUN box install bx-mail,bx-compat-cfml@be,bx-esapi
+
+RUN box coldbox create app name=stachebox skeleton=supersimple && box install --force coldbox@8 && rm -rf testbox
 
 RUN box install stachebox --production
 
