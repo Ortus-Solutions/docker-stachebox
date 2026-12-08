@@ -9,7 +9,7 @@ RUN box install bx-mail,bx-compat-cfml@be,bx-esapi
 
 RUN box coldbox create app name=stachebox skeleton=supersimple && box install --force coldbox@8 && rm -rf testbox
 
-RUN box install stachebox --production
+RUN box install stachebox@be --production
 
 RUN rm -f /app/config/Coldbox.cfc
 
